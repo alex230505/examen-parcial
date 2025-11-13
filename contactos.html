@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIZZA TRADIZIONALE - Contactos</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" type="image/x-icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><i class="fa-solid fa-pizza-slice"></i> PIZZA TRADIZIONALE</h1>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> INICIO</a></li>
+                <li><a href="nosotros.html"><i class="fa-solid fa-users"></i> NOSOTROS</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-book"></i> BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-solid fa-images"></i> GALERÍA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> VÍDEOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-envelope"></i> CONTACTOS</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <main class="contactos-main">
+        <div class="contactos-contenedor">
+            <!-- Sección Información de Contacto -->
+            <section class="informacion-contacto">
+                <h2>Información de Contacto</h2>
+                
+                <table class="tabla-contacto">
+                    <tr>
+                        <td><strong>Dirección:</strong></td>
+                        <td>Jr. Carabaya 552 - Lima Perú<br>Jr. Cannaná 758 - Lima Perú</td>
+                    </tr>
+                </table>
+                
+                <div class="detalles-contacto">
+                    <p><strong>Teléfono:</strong> 997 577 470 | 980 978 484 | (01) 5335242</p>
+                    <p><strong>Email:</strong> info@pizzatradizionale.com</p>
+                </div>
+
+                <div class="horario-atencion">
+                    <h3>Horario de Atención Presencial</h3>
+                    <p><strong>Área de Ventas:</strong><br>De Lunes a Viernes de 8am a 6pm</p>
+                </div>
+            </section>
+
+            <!-- Sección Formulario -->
+            <section class="seccion-formulario">
+                <h2>Déjanos tu comentario</h2>
+                
+                <form class="formulario-contacto">
+                    <div class="grupo-formulario">
+                        <label for="nombre">Nombre y Apellido *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="celular">Celular *</label>
+                        <input type="tel" id="celular" name="celular" placeholder="999 990 990" required>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" placeholder="nombre@dominio.com" required>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="ruc">RUC - Empresa (Opcional)</label>
+                        <input type="text" id="ruc" name="ruc">
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Detalla tu experiencia a continuación como punto de inicio"></textarea>
+                    </div>
+                    
+                    <p class="formulario-obligatorio">* Campos obligatorios</p>
+                    
+                    <button type="submit" class="boton-enviar">Enviar</button>
+                </form>
+            </section>
+
+            <!-- Sección Mapa -->
+            <section class="seccion-mapa">
+                <h2>Ubícanos</h2>
+                <div class="contenedor-mapa">
+                    <div class="info-mapa">
+                        <p><strong>Jirón Carabaya 552</strong><br>
+                        Jirón Carabaya 552, Lima 15001<br>
+                        <em>Cómo llegar</em></p>
+                    </div>
+                    
+                    <div class="contenedor-mapa-iframe">
+                        <!-- Mapa de Google Maps -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.863179702234!2d-77.03554292501906!3d-12.046130940905436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c5f619ee3ec7%3A0x14206cb9cc452b4a!2sJir%C3%B3n%20Carabaya%20552%2C%20Lima%2015001!5e0!3m2!1ses!2spe!4v1700000000000!5m2!1ses!2spe" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    
+                    <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i> </a>
+                    <a href="#"><i class="fa-solid fa-x"></i> </a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    
+                </div>
+                <div><p>&copy;2024 PIZZA TRADIZIONALE - Todos los derechos reservados</p></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        
+    </footer>
+</body>
+</html>
